@@ -1,1 +1,1 @@
-Welcome to the Geoffray wiki!
+Welcome to the Geoffrey wiki! ..todo: wiki
