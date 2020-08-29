@@ -10,17 +10,17 @@ In Geoffrey everything is a hook! There is no need to create objects, extend cla
 
 4. [Routing](#4-routing)
 
-   4.1. [UseGet](#41-routing)
+   4.1. [UseGet](#4-routing)
 
-   4.2. [UsePut](#42-routing)
+   4.2. [UsePut](#4-routing)
 
-4.3. [UsePatch](#43-routing)
+   4.3. [UsePatch](#4-routing)
 
-4.4. [UsePost](#43-routing)
+   4.4. [UsePost](#4-routing)
 
-4.5. [UseDelete](#43-routing)
+   4.5. [UseDelete](#4-routing)
 
-4.6. [UseCustom](#43-routing)
+   4.6. [UseCustom](#4-routing)
 
 
 ## 1. UseHttpServer
