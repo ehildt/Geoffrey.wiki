@@ -1,35 +1,31 @@
-# 1. Hooks Basics
-
 In Geoffrey everything is a hook! There is no need to create objects, extend classes, annotate their properties etc. In general most of Geoffrey's hooks can be used literally anywhere in your code. There are a few exceptions thou we will cover them as we go along with the documentation.
 
 # Table of Contents
 
-1. [Hooks Basics](#2-hooks-basics)
-
-    1.1. [UseHttpServer](#11-usehttpserver)
-
-    1.2. [UseSecureHttpServer](#12-usesecurehttpserver)
-
-    1.3. [UseSecurityContext](#13-usesecuritycontext)
-
-    1.4. [Routing](#14-routing)
-
-    1.4.1. [UseGet](#14-routing)
-
-    1.4.2. [UsePut](#14-routing)
-
-    1.4.3. [UsePatch](#14-routing)
-
-    1.4.4. [UsePost](#14-routing)
-
-    1.4.5. [UseDelete](#14-routing)
-
-    1.4.6. [UseCustom](#14-routing)
 
 
+    1. [UseHttpServer](#1-usehttpserver)
+
+    2. [UseSecureHttpServer](#12-usesecurehttpserver)
+
+    3. [UseSecurityContext](#13-usesecuritycontext)
+
+    4. [Routing](#4-routing)
+
+    4.1. [UseGet](#41-routing)
+
+    4.2. [UsePut](#42-routing)
+
+    4.3. [UsePatch](#43-routing)
+
+    4.4. [UsePost](#43-routing)
+
+    4.5. [UseDelete](#43-routing)
+
+    4.6. [UseCustom](#43-routing)
 
 
-## 1.1. UseHttpServer
+## 1. UseHttpServer
 
 The **useHttpServer** does a few things for us. 
 
@@ -61,7 +57,7 @@ Example
 
     HttpServer server = await useHttpServer('localhost', 8080);
 
-## 1.2. UseSecureHttpServer
+## 2. UseSecureHttpServer
 
 The **useSecureHttpServer** hook essentially does the same thing the **useHttpServer** hook does. However it comes with one additional required parameter, the security context!
 
@@ -77,7 +73,7 @@ Example
 
     HttpServer server = await useSecureHttpServer('localhost', 443, sctx);
 
-## 1.3. UseSecurityContext
+## 3. UseSecurityContext
 
 The **UseSecurityContext** creates a SecurityContext by simply setting the certificate, privateKey and the password. For a more advanced usage we recommend to use the **SecurityContext** from the **dart:io** api.
 
@@ -91,7 +87,7 @@ Example
 
     SecurityContext sctx = useSecurityContext(cert: 'cert.pem', pkey: 'key.pem');
 
-## 1.4. Routing
+## 4. Routing
 
 All of the route hooks are pretty much identical. Let's take **useGet** as an example.
 
@@ -109,6 +105,6 @@ The **route** and **handleRequest** parameters are both required. **handleReques
 * useDelete / useRemoveDelete
 * useCustom / useRemoveCustom
 
-## 1.5. UsePublicDir
+## 5. UsePublicDir
 
 to be continue..
