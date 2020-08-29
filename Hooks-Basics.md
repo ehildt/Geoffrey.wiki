@@ -1,3 +1,7 @@
+# 1. Hooks Basics
+
+In Geoffrey everything is a hook! There is no need to create objects, extend classes, annotate their properties etc. In general most of Geoffrey's hooks can be used literally anywhere in your code. There are a few exceptions thou we will cover them as we go along with the documentation.
+
 # Table of Contents
 
 1. [Hooks Basics](#2-hooks-basics)
@@ -23,9 +27,7 @@
     1.4.6. [UseCustom](#14-routing)
 
 
-# 1. Hooks Basics
 
-In Geoffrey everything is a hook! There is no need to create objects, extend classes, annotate their properties etc. In general most of Geoffrey's hooks can be used literally anywhere in your code. There are a few exceptions thou we will cover them as we go along with the documentation.
 
 ## 1.1. UseHttpServer
 
