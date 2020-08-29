@@ -2,27 +2,25 @@ In Geoffrey everything is a hook! There is no need to create objects, extend cla
 
 # Table of Contents
 
+1. [UseHttpServer](#1-usehttpserver)
 
+2. [UseSecureHttpServer](#12-usesecurehttpserver)
 
-    1. [UseHttpServer](#1-usehttpserver)
+3. [UseSecurityContext](#13-usesecuritycontext)
 
-    2. [UseSecureHttpServer](#12-usesecurehttpserver)
+4. [Routing](#4-routing)
 
-    3. [UseSecurityContext](#13-usesecuritycontext)
+4.1. [UseGet](#41-routing)
 
-    4. [Routing](#4-routing)
+4.2. [UsePut](#42-routing)
 
-    4.1. [UseGet](#41-routing)
+4.3. [UsePatch](#43-routing)
 
-    4.2. [UsePut](#42-routing)
+4.4. [UsePost](#43-routing)
 
-    4.3. [UsePatch](#43-routing)
+4.5. [UseDelete](#43-routing)
 
-    4.4. [UsePost](#43-routing)
-
-    4.5. [UseDelete](#43-routing)
-
-    4.6. [UseCustom](#43-routing)
+4.6. [UseCustom](#43-routing)
 
 
 ## 1. UseHttpServer
