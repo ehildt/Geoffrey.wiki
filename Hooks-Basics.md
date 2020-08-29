@@ -8,19 +8,19 @@
 
     1.3. [UseSecurityContext](#13-usesecuritycontext)
 
-    1.4. [Use < Route >](#14-use-<-route->)
+    1.4. [Routing](#14-routing)
 
-    1.4.1. [UseGet](#14-use-<-route->)
+    1.4.1. [UseGet](#14-routing)
 
-    1.4.2. [UsePut](#14-use-<-route->)
+    1.4.2. [UsePut](#14-routing)
 
-    1.4.3. [UsePatch](#14-use-<-route->)
+    1.4.3. [UsePatch](#14-routing)
 
-    1.4.4. [UsePost](#14-use-<-route->)
+    1.4.4. [UsePost](#14-routing)
 
-    1.4.5. [UseDelete](#14-use-<-route->)
+    1.4.5. [UseDelete](#14-routing)
 
-    1.4.6. [UseCustom](#14-use-<-route->)
+    1.4.6. [UseCustom](#14-routing)
 
 
 # 1. Hooks Basics
@@ -89,7 +89,7 @@ Example
 
     SecurityContext sctx = useSecurityContext(cert: 'cert.pem', pkey: 'key.pem');
 
-## 1.4. Use < Route >
+## 1.4. Routing
 
 All of the route hooks are pretty much identical. Let's take **useGet** as an example.
 
