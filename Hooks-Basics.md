@@ -10,9 +10,9 @@ In Geoffrey everything is a hook! There is no need to create objects, extend cla
 
 4. [Routing](#4-routing)
 
-  4.1. [UseGet](#41-routing)
+   4.1. [UseGet](#41-routing)
 
-  4.2. [UsePut](#42-routing)
+   4.2. [UsePut](#42-routing)
 
 4.3. [UsePatch](#43-routing)
 
